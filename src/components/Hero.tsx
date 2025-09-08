@@ -50,13 +50,6 @@ const Hero = () => {
       } catch (error) {
         console.error('API readiness check failed:', error);
         setApiReady(false);
-        setMessages(prev => [...prev, {
-          id: 'api-error',
-          content: 'ERROR: Failed to initialize AI services. Please check your configuration.',
-          isBot: true,
-          timestamp: new Date(),
-          isError: true
-        }]);
       }
     };
 
@@ -80,66 +73,27 @@ const Hero = () => {
     setIsLoading(true);
 
     try {
-      if (currentInput.toLowerCase().trim() === 'diagnostic') {
-      
-        const runFullTest = async (): Promise<boolean> => {
-          try {
-            console.log("Running full system diagnostic...");
-            return true; 
-          } catch (error) {
-            console.error("Diagnostic failed:", error);
-            return false; 
-          }
-        };
-
-        const testResult = await runFullTest();
-        const diagnosticResponse: Message = {
-          id: (Date.now() + 1).toString(),
-          content: `DIAGNOSTIC COMPLETE: Check console (F12) for detailed results.
-System Status: ${testResult ? 'ALL SYSTEMS GO' : 'ISSUES DETECTED'}
-
-If problems persist:
-1. Check your .env.local file
-2. Restart your development server
-3. Verify your Gemini API key is valid`,
-          isBot: true,
-          timestamp: new Date(),
-          isError: !testResult,
-        };
-        setMessages(prev => [...prev, diagnosticResponse]);
-        setIsLoading(false);
-        return;
-      }
-
       const botResponseText = await geminiService.generateResponse(currentInput);
-      
+
       const botResponse: Message = {
         id: (Date.now() + 1).toString(),
         content: botResponseText,
         isBot: true,
         timestamp: new Date(),
       };
-      
+
       setMessages(prev => [...prev, botResponse]);
     } catch (error) {
       console.error('Error getting response:', error);
       
       const errorResponse: Message = {
         id: (Date.now() + 1).toString(),
-        content: `ERROR: Failed to process your request.
-System Status: AI service unavailable
-Error: ${error instanceof Error ? error.message : 'Unknown error'}
-
-Troubleshooting steps:
-1. Type "diagnostic" to run system tests
-2. Check your internet connection
-3. Verify API configuration
-4. Try restarting the application`,
+        content: `ERROR: Failed to process your request. Please try again later.`,
         isBot: true,
         timestamp: new Date(),
         isError: true,
       };
-      
+
       setMessages(prev => [...prev, errorResponse]);
     } finally {
       setIsLoading(false);
