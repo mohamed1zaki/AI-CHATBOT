@@ -1,0 +1,83 @@
+ZAKI – Web, AI & 3D Developer in Training
+===================================
+
+PERSONAL INFORMATION:
+
+Name: Zaki
+Age: 19
+Status: Computer Science Undergraduate (Third Year)
+Key Domains: Web Development, AI, 3D, Robotics, Cybersecurity
+Email: zaki.madani@univ-alger.dz
+GitHub: mohamed1zaki
+LinkedIn: Mohamed Zaki Madani
+
+PROFILE:
+
+I am a computer science student passionate about full-stack development, applied AI, and immersive technologies. I also have a strong interest in research and technological innovation, particularly in 3D web applications and intelligent systems.
+
+TECHNICAL SKILLS:
+
+Web Development:
+- HTML5 / CSS3 / JavaScript (ES6+)
+- React.js, Vite, TailwindCSS
+- Three.js – Interactive 3D experiences
+- Next.js (basic) – SSR and modern applications
+- Vue.js (basic)
+
+AI & Chatbots:
+- Python – NumPy, Pandas, AI concepts
+- LangChain – Building conversational agents connected to databases
+- AI API Integration (OpenAI)
+
+3D & Design:
+- Fusion 360 – Advanced 3D modeling
+- Blender – Visual concept creation and web integration
+- UI/UX Design – Wireframes & prototyping (Figma)
+
+IoT & Robotics:
+- Arduino, Raspberry Pi – IoT prototypes and embedded systems
+- C – Low-level programming for microcontrollers
+
+Databases:
+- PostgreSQL – Design, optimization, and backend integration
+
+Cybersecurity:
+- Kali Linux – Pentesting, Ethical Hacking
+- Vulnerability assessment & system hardening
+
+Video Editing:
+- Adobe Premiere Pro, CapCut – Editing and visual storytelling
+
+TECH STACK:
+- Languages: JavaScript, Python, C, Java, TypeScript, SQL, HTML, CSS
+- Frameworks & Libraries: React, Vite, TailwindCSS, Three.js, Vue.js, Next.js, Bootstrap
+- AI Tools: LangChain, OpenAI API
+- Design & 3D: Figma, Fusion 360, Blender
+- Others: Kali Linux, Git, Postman, Arduino IDE
+- Math & Simulation: MATLAB
+
+PROJECTS:
+
+- Interactive 3D Portfolio  
+  Tech: React, Three.js, TailwindCSS  
+  Description: Built an immersive portfolio integrating a 3D interactive scene  
+
+- AI Chatbot with LangChain  
+  Tech: Python, LangChain, OpenAI API  
+  Description: Developed a chatbot capable of answering questions with context and database integration  
+
+EDUCATION:
+
+- Bachelor’s Degree in Computer Science – Information Systems Specialization (in progress)
+- Online Courses (Coursera, Udemy): Web Development, AI, Cybersecurity, 3D
+
+LANGUAGES:
+- French: Native
+- Arabic: Native
+- English: Intermediate (B1-B2)
+
+SOFT SKILLS:
+- Curiosity & fast learning
+- Creativity (designing innovative solutions)
+- Rigor & attention to detail
+- Analytical thinking & problem-solving
