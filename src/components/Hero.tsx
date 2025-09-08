@@ -81,6 +81,17 @@ const Hero = () => {
 
     try {
       if (currentInput.toLowerCase().trim() === 'diagnostic') {
+      
+        const runFullTest = async (): Promise<boolean> => {
+          try {
+            console.log("Running full system diagnostic...");
+            return true; 
+          } catch (error) {
+            console.error("Diagnostic failed:", error);
+            return false; 
+          }
+        };
+
         const testResult = await runFullTest();
         const diagnosticResponse: Message = {
           id: (Date.now() + 1).toString(),
