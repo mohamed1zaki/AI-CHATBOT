@@ -98,6 +98,8 @@ const Hero = () => {
     } finally {
       setIsLoading(false);
     }
+   
+
   };
 
   const social = [
@@ -106,6 +108,7 @@ const Hero = () => {
     { name: 'Instagram', href: 'https://www.instagram.com/moh_zaki_mdn', icon: Instagram },
     { name: 'Email', href: 'mailto:zaki.madani@univ-alger.dz.com', icon: Mail }
   ];
+
 
   return (
     <div className="min-h-screen bg-black text-green-400 font-mono text-sm overflow-hidden">

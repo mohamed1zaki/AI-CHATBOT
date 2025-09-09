@@ -66,6 +66,10 @@ PROJECTS:
   Tech: Python, LangChain, OpenAI API  
   Description: Developed a chatbot capable of answering questions with context and database integration  
 
+- Sneakers E-commerce Website  
+  Tech: HTML, CSS, JavaScript  
+  Description: Collaborated with a teammate to design and build an online store for sneakers, including product pages and a responsive layout  
+
 EDUCATION:
 
 - Bachelor’s Degree in Computer Science – Information Systems Specialization (in progress)
